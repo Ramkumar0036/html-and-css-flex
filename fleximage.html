@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<head>
+<title>Flexbox Image</title>
+<style>
+body {
+margin: 0;
+padding: 0;
+font-family: Arial, sans-serif;
+background: #f0f0f0;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+}
+h1 {
+font-family:sans-serif;
+font-size: 50px;
+font-weight: bold;
+text-transform: uppercase;
+text-align: center;
+color: white;
+padding:60px;
+background-image: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80");
+background-size: cover;
+background-position: center;
+border-radius: 12px;
+}
+.flex-container {
+display: flex;               
+flex-wrap: wrap;             
+gap: 15px;                   
+padding: 20px;
+background: white;
+border-radius: 10px;
+box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+max-width: 90%;              
+}
+.flex-container img {
+width: 200px;               
+height: 150px;               
+object-fit: cover;           
+border-radius: 10px;
+flex-grow: 1;               
+}
+</style>
+</head>
+<body>
+<h1>DISPLAY FLEX PROPERTIES</h1>
+<div class="flex-container">
+<img src="https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?w=500" alt="image1">
+<img src="https://images.unsplash.com/photo-1521747116042-5a810fda9664?w=500" alt="image2">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500" alt="image3">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500" alt="image4">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=500" alt="image5">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=500" alt="image6">
+<img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500" alt="image7">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500" alt="image8">
+<img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=500" alt="image9">
+</div>
+</body>
+</html>
